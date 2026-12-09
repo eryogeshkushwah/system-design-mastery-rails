@@ -1,0 +1,3 @@
+--format documentation
+--color
+--pattern "{spec,[0-9][0-9]-*/spec,designs/*/spec}/**/*_spec.rb"
